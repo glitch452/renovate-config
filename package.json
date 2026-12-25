@@ -30,8 +30,8 @@
     "@commitlint/cli": "21.3.0",
     "@commitlint/config-conventional": "21.3.0",
     "husky": "9.1.7",
-    "lint-staged": "17.7.0",
+    "lint-staged": "17.7.1",
     "prettier": "3.10.3",
-    "typescript": "7.0.2"
+    "typescript": "7.1.2"
   }
 }
